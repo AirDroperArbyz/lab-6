@@ -1,0 +1,9 @@
+C:\Users\Zver\source\repos\TaxiStationSolution\DataObjects\bin\Debug\DataObjects.dll
+C:\Users\Zver\source\repos\TaxiStationSolution\DataObjects\bin\Debug\DataObjects.pdb
+C:\Users\Zver\source\repos\TaxiStationSolution\DataObjects\bin\Debug\BusinessObjects.dll
+C:\Users\Zver\source\repos\TaxiStationSolution\DataObjects\bin\Debug\BusinessObjects.pdb
+C:\Users\Zver\source\repos\TaxiStationSolution\DataObjects\obj\Debug\DataObjects.csproj.AssemblyReference.cache
+C:\Users\Zver\source\repos\TaxiStationSolution\DataObjects\obj\Debug\DataObjects.csproj.CoreCompileInputs.cache
+C:\Users\Zver\source\repos\TaxiStationSolution\DataObjects\obj\Debug\DataObje.1994DC2D.Up2Date
+C:\Users\Zver\source\repos\TaxiStationSolution\DataObjects\obj\Debug\DataObjects.dll
+C:\Users\Zver\source\repos\TaxiStationSolution\DataObjects\obj\Debug\DataObjects.pdb
