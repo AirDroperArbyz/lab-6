@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Fleet>
+  <Car Type="Sedan">
+    <Brand>Toyota</Brand>
+    <Model>Camry</Model>
+    <Price>28000</Price>
+    <FuelConsumption>7.8</FuelConsumption>
+    <MaxSpeed>210</MaxSpeed>
+    <ExtraParam>480</ExtraParam>
+  </Car>
+  <Car Type="Minivan">
+    <Brand>Hyundai</Brand>
+    <Model>Staria</Model>
+    <Price>42000</Price>
+    <FuelConsumption>9.5</FuelConsumption>
+    <MaxSpeed>185</MaxSpeed>
+    <ExtraParam>7</ExtraParam>
+  </Car>
+  <Car Type="Electric">
+    <Brand>Tesla</Brand>
+    <Model>Model 3</Model>
+    <Price>39000</Price>
+    <FuelConsumption>14.5</FuelConsumption>
+    <MaxSpeed>225</MaxSpeed>
+    <ExtraParam>560</ExtraParam>
+  </Car>
+  <Car Type="Sedan">
+    <Brand>Volkswagen</Brand>
+    <Model>Polo</Model>
+    <Price>16500</Price>
+    <FuelConsumption>6.1</FuelConsumption>
+    <MaxSpeed>190</MaxSpeed>
+    <ExtraParam>460</ExtraParam>
+  </Car>
+</Fleet>

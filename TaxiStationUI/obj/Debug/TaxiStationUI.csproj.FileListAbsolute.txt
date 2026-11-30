@@ -1,0 +1,17 @@
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\bin\Debug\TaxiStationUI.exe.config
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\bin\Debug\TaxiStationUI.exe
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\bin\Debug\TaxiStationUI.pdb
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\bin\Debug\BusinessObjects.dll
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\bin\Debug\ServiceLayer.dll
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\bin\Debug\DataObjects.dll
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\bin\Debug\BusinessObjects.pdb
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\bin\Debug\ServiceLayer.pdb
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\bin\Debug\DataObjects.pdb
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\obj\Debug\TaxiStationUI.csproj.AssemblyReference.cache
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\obj\Debug\TaxiStationUI.MainForm.resources
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\obj\Debug\TaxiStationUI.Properties.Resources.resources
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\obj\Debug\TaxiStationUI.csproj.GenerateResource.cache
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\obj\Debug\TaxiStationUI.csproj.CoreCompileInputs.cache
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\obj\Debug\TaxiStat.454C7B9A.Up2Date
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\obj\Debug\TaxiStationUI.exe
+C:\Users\Zver\source\repos\TaxiStationSolution\TaxiStationUI\obj\Debug\TaxiStationUI.pdb
